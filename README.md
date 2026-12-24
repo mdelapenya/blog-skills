@@ -1,6 +1,6 @@
 # Hugo Blog Skills
 
-Six AI agent skills for managing a Hugo blog: writing, editing, translating, auditing, planning, and promotion.
+Seven AI agent skills for managing a Hugo blog: writing, illustrating, editing, translating, auditing, planning, and promotion.
 
 Reusable AI agent skills for managing any Hugo blog.
 
@@ -9,6 +9,7 @@ Reusable AI agent skills for managing any Hugo blog.
 | Skill | Purpose | Trigger phrases |
 |---|---|---|
 | **blog-writer** | Create new posts through an interview-driven workflow | "write a post", "new blog post", "draft a post" |
+| **blog-illustrator** | Create a cover consistent with the blog and series after drafting | "illustrate this post", "make a matching cover" |
 | **blog-editor** | Review and edit existing posts for tone, structure, and conventions | "review this post", "edit the blog post", "check my front matter" |
 | **blog-translator** | Translate existing posts into the blog's other languages | "translate this post", "write the Spanish version", "check stale translations" |
 | **blog-keeper** | Audit internal links, cross-references, and "coming soon" teasers | "check blog links", "audit posts", "find broken links" |
@@ -77,6 +78,8 @@ blog-skills/
 │   │   ├── SKILL.md
 │   │   └── references/
 │   │       └── front-matter-example.md
+│   ├── blog-illustrator/
+│   │   └── SKILL.md
 │   ├── blog-editor/
 │   │   └── SKILL.md
 │   ├── blog-translator/
