@@ -56,11 +56,13 @@ Before drafting, walk the planned sections and ask of each one: would a diagram,
 
 A post whose only image is the cover is the common failure mode, not a neutral outcome. Screenshots and diagrams replace paragraphs of explanation, and a post that never uses one is usually a post making the reader hold a picture in their head.
 
-For each visual the post needs, agree the intent with the author and use the images directory from `blog-config.md` for the path (typically `static/images/posts/YYYY-MM-DD-slug/`). If the asset does not exist yet, write the markdown with its final path and list for the author exactly which images to produce. Never point at an image nobody is going to create.
+For each inline visual the post needs, agree the intent with the author and use the images directory from `blog-config.md` for the path (typically `static/images/posts/YYYY-MM-DD-slug/`). If the asset does not exist yet, write the markdown with its final path and list for the author exactly which images to produce. Never point at an image nobody is going to create.
 
 ### Step 4: Draft the post
 
 Write the complete post following front matter conventions, structure patterns, and tone rules below. Create the file in `content/posts/` with the correct naming convention.
+
+When a cover is part of the brief, pass the draft, reader shift and any approved references to `blog-illustrator` before editorial review. Keep an existing approved cover unless the author asks for a replacement. Add the cover path only once the image exists.
 
 ### Step 5: Validate
 

@@ -1,7 +1,7 @@
 {
   "name": "blog-skills",
   "version": "1.2.0",
-  "description": "Six skills for managing a Hugo blog: writing, editing, translating, auditing, planning, and promotion.",
+  "description": "Seven skills for managing a Hugo blog: writing, illustrating, editing, translating, auditing, planning, and promotion.",
   "author": {
     "name": "Manuel de la Peña",
     "url": "https://github.com/mdelapenya"

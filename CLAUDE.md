@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Cross-platform AI agent skills for managing a Hugo blog. Contains six skills (writer, editor, translator, keeper, planner, marketer) that work with Claude Code, GitHub Copilot, OpenAI Codex, and Gemini CLI.
+Cross-platform AI agent skills for managing a Hugo blog. Contains seven skills (writer, illustrator, editor, translator, keeper, planner, marketer) that work with Claude Code, GitHub Copilot, OpenAI Codex, and Gemini CLI.
 
 The canonical skill files live in `skills/`. Platform-specific discovery paths (`.agents/skills`, `.claude/skills`, `.github/skills`, `.gemini/skills`) are symlinks to `../skills`.
 
@@ -16,6 +16,8 @@ skills/                          # Canonical skill files (edit here)
 │   ├── SKILL.md
 │   └── references/
 │       └── front-matter-example.md
+├── blog-illustrator/            # Create covers in the blog’s visual style
+│   └── SKILL.md
 ├── blog-editor/                 # Review and edit existing posts
 │   └── SKILL.md
 ├── blog-translator/             # Translate posts into the blog's other languages
@@ -90,7 +92,7 @@ These conventions apply to all blog content the skills produce:
 ## Verification
 
 ```bash
-# All platform paths show the same 6 skills
+# All platform paths show the same 7 skills
 ls skills/ .agents/skills/ .claude/skills/ .github/skills/ .gemini/skills/
 
 # User-global symlinks resolve correctly
